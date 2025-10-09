@@ -110,7 +110,7 @@ O projeto utiliza uma **abordagem híbrida**: Python para geração e visualiza�
     - `data_clean.csv` → dados limpos.
     - `summary_by_product.csv` → resumo de vendas por produto.
 - **`eda_plots.py`**  
-  - Lê o **dataset limpo (`data_clean.csv`)** e gera **gráficos exploratórios** (`monthly_sales.png` e `top_products_bar.png`).  
+  - Lê o **dataset limpo (`data_clean.csv`)** e gera **gráficos exploratórios**.  
   - Permite **visualizar insights de forma gráfica**, semelhante ao que uma query SQL faria.
 
 ### 2️⃣ Queries SQL
