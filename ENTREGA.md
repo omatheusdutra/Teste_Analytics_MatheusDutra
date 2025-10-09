@@ -124,7 +124,3 @@ sqlite3 vendas.db
 -- cole queries do arquivo sql/consultas_sql.sql
 ```
 
-
-## Contato
-
-Matheus Dutra — (adicione seu e-mail ou LinkedIn aqui)
